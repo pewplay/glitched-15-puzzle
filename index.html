@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Glitched 15 Puzzle</title>
+  <meta name="description" content="A classic 15 sliding puzzle that glitches every now and then.">
+  <meta name="theme-color" content="#91AA9D">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="board" aria-label="Sliding puzzle board"></canvas>
+
+  <div id="hud" class="hud top">
+    <h1 class="title">Glitched 15 Puzzle</h1>
+    <div class="stats">
+      <div class="stat"><span class="label">Time</span><span class="value" id="time">00:00</span></div>
+      <div class="stat"><span class="label">Moves</span><span class="value" id="moves">0</span></div>
+      <div class="stat"><span class="label">Best</span><span class="value" id="best">--:--</span></div>
+    </div>
+    <div class="buttons">
+      <button type="button" id="btn-new">New game</button>
+      <button type="button" id="btn-help" aria-label="How to play">?</button>
+    </div>
+  </div>
+
+  <div id="help" class="help" hidden>
+    <div class="help-card">
+      <h2>How to play</h2>
+      <p>Slide the tiles until they read 1 to 15 in order, left to right and top to bottom, with the empty space in the bottom-right corner.</p>
+      <ul>
+        <li><strong>Tap or click</strong> a tile in the same row or column as the gap to slide it (and every tile between them).</li>
+        <li><strong>Swipe</strong> on a tile to push it toward the gap, or swipe anywhere else to move the tile next to the gap.</li>
+        <li><strong>Arrow keys</strong> move a single tile, <strong>WASD</strong> shifts a whole row or column.</li>
+        <li><strong>Space</strong> starts a new game, <strong>Esc</strong> opens and closes this help.</li>
+      </ul>
+      <p>The developer never had time to fix a few bugs, so the board glitches out from time to time. Hold on and wait for it to settle.</p>
+      <p><strong>Good luck. The clock is ticking!</strong></p>
+      <button type="button" id="btn-close">Back to the game</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
