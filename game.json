@@ -1,1 +1,90 @@
-{"$schema":"https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json","about":"The memory bank is buggy. Fifteen numbered data shards are scrambled on a four-by-four board, and you slide them back into order from 1 to 15 with the empty space in the bottom-right corner. Tap a far shard and it pushes the whole row or column along with it; a check mark shows which shards are already home, and holding Peek reveals the goal underneath.\n\nThe twist is the glitch timer. When it runs out, the board shakes with a burst of static and slides a few tiles by itself, undoing part of your work. The glitch only ever makes legal slides, so the puzzle always stays solvable — you just have to ride it and re-plan. Undo is there when a glitch ruins a nearly finished row.\n\nThree modes: Calm has a gentle scramble, glitches that only flicker and unlimited undo. Classic lets glitches slide two tiles and gives you five undos. Surge scrambles deep, glitches slide three tiles, undos drop to two and points pay 1.5x. Every shard carries its row group's pattern — dots, stripes, crosses or rings — so the board never depends on colour alone. Your best score, time and moves are saved per mode.","added":"2026-09-28","author":"PewPlay","category":"Puzzle","controls":[{"action":"Slide a tile (and those between it and the gap)","input":"Click / Tap"},{"action":"Push a tile toward the gap","input":"Swipe"},{"action":"Slide one tile into the gap","input":"Arrow keys / WASD"},{"action":"Undo a move","input":"U"},{"action":"Show the goal layout","input":"Hold H / Peek button"},{"action":"New board","input":"N"},{"action":"Pause and resume","input":"Esc or P"},{"action":"Sound on or off","input":"M"}],"cover":"cover.png","description":"Slide the fifteen data shards back into order on a buggy memory bank that periodically glitches and slides tiles by itself, in this free 15 puzzle for your browser.","draft":false,"faq":[{"answer":"Yes. It is completely free and runs in your browser with no download or sign-up.","question":"Is Glitched 15 Puzzle free to play?"},{"answer":"Yes. Tap a tile to slide it or swipe it toward the gap; the board resizes to fit your screen in portrait and landscape.","question":"Can I play it on a phone or tablet?"},{"answer":"Yes. Boards are scrambled with legal slides, and glitches only make legal slides too, so a solution always exists.","question":"Is every puzzle solvable, even after a glitch?"},{"answer":"Calm scrambles gently, glitches only flicker and undo is unlimited. Classic glitches slide two tiles with five undos. Surge scrambles deep, glitches slide three tiles, undo drops to two and points pay 1.5x.","question":"What is the difference between Calm, Classic and Surge?"},{"answer":"Yes. Every tile shows its number plus its row group's pattern — dots, stripes, crosses or rings — home tiles get a check mark, and Peek shows the goal numbers, so nothing depends on colour alone.","question":"I am colorblind. Can I still play?"}],"howToPlay":"Arrange the tiles in order from 1 to 15, reading left to right and top to bottom, with the empty space in the bottom-right corner. Only tiles in the same row or column as the gap can slide, and tapping a distant tile pushes every tile between it and the gap. The clock and the glitch timer start on your first move. When the glitch timer runs out the board shakes and slides a few tiles by itself (in Calm it only flickers); finish anyway for points, with a bonus for every glitch you rode.","orientation":"any","playMode":"SinglePlayer","screenshots":["screenshots/1.png","screenshots/2.png","screenshots/3.png"],"tags":["sliding puzzle","15 puzzle","number puzzle","logic","brain teaser","colorblind friendly"],"tips":["Solve the top row first, then the second row, and try not to disturb them again.","Finish the last two rows column by column: park 9 and 13 together, then 10 and 14.","Tapping a far tile moves several tiles in one move, which keeps your move count low.","Watch the glitch timer: if a glitch is about to hit, avoid leaving a nearly finished row next to the gap.","Save an undo for right after a glitch — it takes back your last move, not the glitch, so re-plan from the new board."],"title":"Glitched 15 Puzzle"}
+{
+  "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
+  "about": "The memory bank is buggy. Fifteen numbered data shards are scrambled on a four-by-four board, and you slide them back into order from 1 to 15 with the empty space in the bottom-right corner. Tap a far shard and it pushes the whole row or column along with it; a check mark shows which shards are already home, and holding Peek reveals the goal underneath.\n\nThe twist is the glitch timer. When it runs out, the board shakes with a burst of static and slides a few tiles by itself, undoing part of your work. The glitch only ever makes legal slides, so the puzzle always stays solvable — you just have to ride it and re-plan. Undo is there when a glitch ruins a nearly finished row.\n\nThree modes: Calm has a gentle scramble, glitches that only flicker and unlimited undo. Classic lets glitches slide two tiles and gives you five undos. Surge scrambles deep, glitches slide three tiles, undos drop to two and points pay 1.5x. Every shard carries its row group's pattern — dots, stripes, crosses or rings — so the board never depends on colour alone. Your best score, time and moves are saved per mode.",
+  "added": "2026-09-28",
+  "author": "PewPlay",
+  "category": "Puzzle",
+  "controls": [
+    {
+      "action": "Slide a tile (and those between it and the gap)",
+      "input": "Click / Tap"
+    },
+    {
+      "action": "Push a tile toward the gap",
+      "input": "Swipe"
+    },
+    {
+      "action": "Slide one tile into the gap",
+      "input": "Arrow keys / WASD"
+    },
+    {
+      "action": "Undo a move",
+      "input": "U"
+    },
+    {
+      "action": "Show the goal layout",
+      "input": "Hold H / Peek button"
+    },
+    {
+      "action": "New board",
+      "input": "N"
+    },
+    {
+      "action": "Pause and resume",
+      "input": "Esc or P"
+    },
+    {
+      "action": "Sound on or off",
+      "input": "M"
+    }
+  ],
+  "cover": "cover.png",
+  "description": "Slide the fifteen data shards back into order on a buggy memory bank that glitches and slides tiles by itself, in this free 15 puzzle for your browser.",
+  "draft": false,
+  "faq": [
+    {
+      "answer": "Yes. It is completely free and runs in your browser with no download or sign-up.",
+      "question": "Is Glitched 15 Puzzle free to play?"
+    },
+    {
+      "answer": "Yes. Tap a tile to slide it or swipe it toward the gap; the board resizes to fit your screen in portrait and landscape.",
+      "question": "Can I play it on a phone or tablet?"
+    },
+    {
+      "answer": "Yes. Boards are scrambled with legal slides, and glitches only make legal slides too, so a solution always exists.",
+      "question": "Is every puzzle solvable, even after a glitch?"
+    },
+    {
+      "answer": "Calm scrambles gently, glitches only flicker and undo is unlimited. Classic glitches slide two tiles with five undos. Surge scrambles deep, glitches slide three tiles, undo drops to two and points pay 1.5x.",
+      "question": "What is the difference between Calm, Classic and Surge?"
+    },
+    {
+      "answer": "Yes. Every tile shows its number plus its row group's pattern — dots, stripes, crosses or rings — home tiles get a check mark, and Peek shows the goal numbers, so nothing depends on colour alone.",
+      "question": "I am colorblind. Can I still play?"
+    }
+  ],
+  "howToPlay": "Arrange the tiles in order from 1 to 15, reading left to right and top to bottom, with the empty space in the bottom-right corner. Only tiles in the same row or column as the gap can slide, and tapping a distant tile pushes every tile between it and the gap. The clock and the glitch timer start on your first move. When the glitch timer runs out the board shakes and slides a few tiles by itself (in Calm it only flickers); finish anyway for points, with a bonus for every glitch you rode.",
+  "orientation": "any",
+  "playMode": "SinglePlayer",
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png"
+  ],
+  "tags": [
+    "sliding puzzle",
+    "15 puzzle",
+    "number puzzle",
+    "logic",
+    "brain teaser",
+    "colorblind friendly"
+  ],
+  "tips": [
+    "Solve the top row first, then the second row, and try not to disturb them again.",
+    "Finish the last two rows column by column: park 9 and 13 together, then 10 and 14.",
+    "Tapping a far tile moves several tiles in one move, which keeps your move count low.",
+    "Watch the glitch timer: if a glitch is about to hit, avoid leaving a nearly finished row next to the gap.",
+    "Save an undo for right after a glitch — it takes back your last move, not the glitch, so re-plan from the new board."
+  ],
+  "title": "Glitched 15 Puzzle"
+}
