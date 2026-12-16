@@ -1,6 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/pewplay/pewplay/main/schema/game.schema.json",
-  "about": "The memory bank is buggy. Fifteen numbered data shards are scrambled on a four-by-four board, and you slide them back into order from 1 to 15 with the empty space in the bottom-right corner. Tap a far shard and it pushes the whole row or column along with it; a check mark shows which shards are already home, and holding Peek reveals the goal underneath.\n\nThe twist is the glitch timer. When it runs out, the board shakes with a burst of static and slides a few tiles by itself, undoing part of your work. The glitch only ever makes legal slides, so the puzzle always stays solvable — you just have to ride it and re-plan. Undo is there when a glitch ruins a nearly finished row.\n\nThree modes: Calm has a gentle scramble, glitches that only flicker and unlimited undo. Classic lets glitches slide two tiles and gives you five undos. Surge scrambles deep, glitches slide three tiles, undos drop to two and points pay 1.5x. Every shard carries its row group's pattern — dots, stripes, crosses or rings — so the board never depends on colour alone. Your best score, time and moves are saved per mode.",
+  "about": "The memory bank is buggy. Fifteen numbered, patterned data shards — teal dots, sky stripes, coral crosses and amber rings on warm cream paper — are scrambled on a four-by-four board, and you slide them back into order from 1 to 15 with the empty space in the bottom-right corner. Tap or swipe a far shard and it pushes the whole row or column along with it; a check mark shows which shards are already home, and holding Peek reveals the goal underneath. There are no bars in the way: the mode sits at the top left, your home count big at the top centre with the glitch timer underneath, and the red button at the top right switches fullscreen on and off from inside the game, in the menu too, so you can always get back out.\n\nThe twist is the glitch timer. When it runs out, the board shakes with a burst of static and slides a few tiles by itself, undoing part of your work. The glitch only ever makes legal slides, so the puzzle always stays solvable — you just have to ride it and re-plan. Undo is there when a glitch ruins a nearly finished row.\n\nThree modes: Calm has a gentle scramble, glitches that only flicker and unlimited undo. Classic lets glitches slide two tiles and gives you five undos. Surge scrambles deep, glitches slide three tiles, undos drop to two and points pay 1.5x. Every shard carries its row group's pattern — dots, stripes, crosses or rings — so the board never depends on colour alone. Your best score, time and moves are saved per mode.",
   "added": "2026-09-28",
   "author": "PewPlay",
   "category": "Puzzle",
@@ -30,16 +30,20 @@
       "input": "N"
     },
     {
-      "action": "Pause and resume",
-      "input": "Esc or P"
-    },
-    {
       "action": "Sound on or off",
       "input": "M"
+    },
+    {
+      "action": "Fullscreen on/off, also from the menu",
+      "input": "Red button, top right"
+    },
+    {
+      "action": "Pause (in fullscreen, Esc leaves fullscreen)",
+      "input": "Esc or P"
     }
   ],
   "cover": "cover.png",
-  "description": "Slide the fifteen data shards back into order on a buggy memory bank that glitches and slides tiles by itself, in this free 15 puzzle for your browser.",
+  "description": "Slide the fifteen patterned data shards back into order on a bright, buggy memory bank that glitches and slides tiles by itself, in this free 15 puzzle for your browser.",
   "draft": false,
   "faq": [
     {
@@ -47,7 +51,7 @@
       "question": "Is Glitched 15 Puzzle free to play?"
     },
     {
-      "answer": "Yes. Tap a tile to slide it or swipe it toward the gap; the board resizes to fit your screen in portrait and landscape.",
+      "answer": "Yes. Tap a tile to slide it or swipe it toward the gap — no extra on-screen buttons; the board resizes to fit portrait and landscape, the mode sits top-left, the home count big at the top centre, and the red button top-right is fullscreen. On iPhone, where Safari does not offer element fullscreen, that button is hidden.",
       "question": "Can I play it on a phone or tablet?"
     },
     {

@@ -1,8 +1,10 @@
 /* Glitched 15 Puzzle — original PewPlay sliding puzzle.
-   Fifteen data shards on a buggy 4x4 memory bank: slide them into order
-   1-15 while periodic glitches shake the board and slide tiles by
-   themselves. Glitch slides are always legal moves, so every board
-   stays solvable. Graphics and sounds are generated from code. */
+   Fifteen patterned data shards on a bright, buggy 4x4 memory bank:
+   slide them into order 1-15 while periodic glitches shake the board
+   and slide tiles by themselves. Glitch slides are always legal moves,
+   so every board stays solvable. Zero bars: mode top-left, home count
+   big top-centre with the glitch timer underneath, red fullscreen
+   top-right (also in the menu). Graphics/sounds generated from code. */
 (function () {
   'use strict';
 
@@ -197,6 +199,9 @@
     playing = true;
     $('start').classList.add('hidden');
     $('play').classList.remove('hidden');
+    $('hud-mode').classList.remove('hidden');
+    $('scoreboard').classList.remove('hidden');
+    syncHudMode();
     $('overlay').classList.add('hidden');
     $('board').classList.remove('glitching', 'peek');
     buildBoard();
@@ -352,6 +357,8 @@
     stopTimer();
     $('overlay').classList.add('hidden');
     $('play').classList.add('hidden');
+    $('hud-mode').classList.add('hidden');
+    $('scoreboard').classList.add('hidden');
     $('start').classList.remove('hidden');
     updateRecord();
   }
@@ -365,6 +372,15 @@
   }
 
   /* ---------- input ---------- */
+  var MODE_SUB = {
+    calm: 'Glitches only flicker · ∞ undo',
+    classic: 'Glitches slide 2 tiles · 5 undos',
+    surge: 'Glitches slide 3 tiles · 2 undos · 1.5×'
+  };
+  function syncHudMode() {
+    $('hud-mode-name').textContent = MODES[mode].label + (mode === 'surge' ? ' ×1.5' : '');
+    $('hud-mode-sub').textContent = MODE_SUB[mode];
+  }
   function setMode(m) {
     mode = m;
     store.set('mode', m);
@@ -380,7 +396,10 @@
   $('btn-play').addEventListener('click', newGame);
   $('btn-new').addEventListener('click', function () { if (playing) newGame(); });
   $('btn-undo').addEventListener('click', undo);
-  $('btn-pause').addEventListener('click', pauseGame);
+  $('btn-pause').addEventListener('click', function () {
+    if (paused) { paused = false; $('overlay').classList.add('hidden'); }
+    else pauseGame();
+  });
   $('ov-primary').addEventListener('click', function () { if (primaryAction) primaryAction(); });
   $('ov-secondary').addEventListener('click', toMenu);
 
@@ -427,6 +446,7 @@
     var k = e.key;
     if (k === 'm' || k === 'M') { setSound(!soundOn); return; }
     if (!playing) return;
+    if (k === 'Escape' && fsElement()) return; /* Esc leaves fullscreen, no pause */
     if (k === 'Escape' || k === 'p' || k === 'P') {
       if (paused) { paused = false; $('overlay').classList.add('hidden'); }
       else pauseGame();
@@ -449,6 +469,34 @@
   });
   document.addEventListener('visibilitychange', function () {
     if (document.hidden && playing && started && !over && !paused) pauseGame();
+  });
+
+
+  /* ---------- fullscreen: red button in-game, also in the menu ----------
+     iPhone Safari has no element fullscreen: button hidden. If the
+     request is refused (iframe without allowfullscreen) it hides too. */
+  function fsElement() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
+  function fsSupported() {
+    var el = document.documentElement;
+    return !!((document.fullscreenEnabled || document.webkitFullscreenEnabled) &&
+              (el.requestFullscreen || el.webkitRequestFullscreen));
+  }
+  var btnFs = $('btn-fullscreen');
+  function syncFs() { btnFs.setAttribute('aria-label', fsElement() ? 'Exit fullscreen' : 'Enter fullscreen'); }
+  if (!fsSupported()) btnFs.classList.add('hidden');
+  document.addEventListener('fullscreenchange', syncFs);
+  document.addEventListener('webkitfullscreenchange', syncFs);
+  btnFs.addEventListener('click', function () {
+    try {
+      var pr;
+      if (fsElement()) pr = document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen();
+      else {
+        var el = document.documentElement;
+        pr = el.requestFullscreen ? el.requestFullscreen() : el.webkitRequestFullscreen();
+      }
+      if (pr && pr.catch) pr.catch(function () { btnFs.classList.add('hidden'); });
+      btnFs.blur();
+    } catch (err) { btnFs.classList.add('hidden'); }
   });
 
   /* ---------- boot + test hooks ---------- */
