@@ -2,7 +2,7 @@
 
 ▶ **[Play Glitched 15 Puzzle on PewPlay](https://www.pewplay.com/glitched-15-puzzle/)** — free, in your browser, no download.
 
-Slide the fifteen data shards back into order on a buggy memory bank that periodically glitches and slides tiles by itself, in this free 15 puzzle for your browser.
+Slide the fifteen patterned data shards back into order on a bright, buggy memory bank — warm cream paper, teal dots, sky stripes, coral crosses, amber rings — that periodically glitches and slides tiles by itself, in this free 15 puzzle for your browser. No bars: mode top-left, home count big top-centre with the glitch timer underneath, red fullscreen button top-right (also in the menu).
 
 ## How to play
 
@@ -16,7 +16,8 @@ Arrange the tiles in order from 1 to 15, reading left to right and top to bottom
 | U | Undo a move |
 | Hold H / Peek button | Show the goal layout |
 | N | New board |
-| Esc or P | Pause and resume |
+| Red button, top right | Fullscreen on/off, also from the menu |
+| Esc or P | Pause (in fullscreen, Esc leaves fullscreen) |
 | M | Sound on or off |
 
 ## Run it locally
